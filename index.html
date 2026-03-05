@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="background.jpg" type="image/x-icon">
+    <meta name="description"
+        content="We aim to provide valuable and useful information about profile where we offer rich and diverse content that meets the needs of  our visitors and helps them better understand the topic">
+    <meta name="outhor" content="Mahmoud Ebrahim">
+    <meta name="keywords" content="Html,css,JS,Coding Html and css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <title> 👋 Hi, I'm Mahmoud Ebrahim</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    header {
+        background-image: url("background.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 80vh;
+        margin-top: 50px;
+    }
+
+    span {
+        color: blueviolet;
+    }
+
+    #btn1 {
+        background-color: blueviolet;
+        color: white;
+        padding: 10px 15px;
+        border-radius: 5px;
+        border: none;
+        transition: transform 0.2s ease;
+
+    }
+
+    #btn1:hover {
+        transform: scale(0.8);
+        background-color: white;
+        color: #000;
+        border: solid blueviolet 1px;
+    }
+
+    #btn2 {
+        background-color: white;
+        color: #000;
+        border: solid blueviolet 1px;
+        padding: 10px 15px;
+        border-radius: 10px;
+
+
+    }
+
+    #btn2:hover {
+        background-color: blueviolet;
+        color: white;
+
+
+    }
+
+    /* portfolio */
+    .portfolio-card {
+        border: none;
+        border-radius: 14px;
+        transition: 0.3s ease;
+    }
+
+    .portfolio-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    }
+
+    .portfolio-card img {
+        border-top-left-radius: 14px;
+        border-top-right-radius: 14px;
+    }
+
+    /* Contact Form */
+    .error {
+        color: #ff4d4d;
+        font-size: 13px;
+        display: none;
+        margin-top: -8px;
+        margin-bottom: 10px;
+    }
+
+    :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #e5e7eb;
+        --main: #38bdf8;
+    }
+
+    .light {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #020617;
+        --main: #2563eb;
+    }
+
+    body {
+        background: var(--bg);
+        color: var(--text);
+        transition: .4s;
+    }
+
+    .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+    }
+
+    .card,
+    .skill {
+        background: var(--card);
+        color: var(--text);
+        border: none;
+        transition: .3s;
+    }
+
+    .skill:hover,
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    img.profile {
+        width: 260px;
+        border-radius: 50%;
+        border: 5px solid var(--main);
+    }
+
+    .btn-main {
+        background: var(--main);
+        color: #fff;
+        border: none;
+    }
+
+    .section {
+        padding: 80px 0;
+    }
+
+    .fade {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: .6s;
+    }
+
+    .fade.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+</style>
+
+<body>
+    <!-- section header -->
+    <header id="home">
+        <nav class="navbar navbar-expand-lg bg-body-secondary fixed-top">
+            <div class="container">
+                <h1 class="fw-bolder text-dark"><span class="text-indigo">WE</span> School </h1>
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="collapse navbar-collapse" id="nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li>
+                            <a href="#home"
+                                class="nav-link text-capitalize active fw-bolder fs-4 btn btn-outline-light ">home</a>
+                        </li>
+                        <li><a href="#about"
+                                class="nav-link text-capitalize fw-bolder fs-4 btn btn-outline-light">about</a>
+                        </li>
+                        <li><a href="#portfolio"
+                                class="nav-link text-capitalize fw-bolder fs-4 btn btn-outline-light">portfolio</a></li>
+                        <li><a href="#blog"
+                                class="nav-link text-capitalize fw-bolder fs-4 btn btn-outline-light">blog</a>
+                        </li>
+                        <li><a href="#contoct"
+                                class="nav-link text-capitalize fw-bolder fs-4 btn btn-outline-light">contoct</a></li>
+                        <li>
+                            <button class="btn btn-outline-light" onclick="toggleMode()">🌙</button>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto">
+                        <a href="#proijects" class="text-decoration-none text-capitalize fs-5 text-center"
+                            id="btn1">Ler's
+                            talk</a>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <section class="container" style="padding-top: 100px;">
+            <div class="row">
+                <div class="col-12 col-ms-12 col-md-12 col-lg-6 col-xl-6 col-xxl-6">
+                    <h1 class="text-capitalize fw-bolder text-dark">👋 Hi, I'm <span class="text-indigo">Mahmoud
+                            Ebrahim</span></h1>
+                    <h3 class="text-capitalize fw-bolder text-dark">frontend Developer</h3>
+                    <p class="text-dark">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo, harum adipisci!
+                        Quo quidem
+                        doloribus
+                        ratione assumenda ducimus nostrum mollitia, distinctio odit explicabo dolores. Quo consequatur
+                        velit
+                        aliquid, possimus minima in.</p>
+                    <a href="#proijects" class="text-decoration-none text-capitalize fs-5" id="btn1">Hire
+                        Me</a></button>
+                    <a href="#proijects" class="text-decoration-none text-capitalize fs-5" id="btn2">see
+                        proijects</a></button>
+
+                </div>
+
+            </div>
+
+            </div>
+        </section>
+    </header>
+    <!-- section About  -->
+    <section class="container mt-5" id="about">
+        <div class="text-center p-5">
+            <h1 style="font-size: 8vh;">😎About😎</h1>
+            <p>Hello! I’m Mahmoud Ibrahim, a high school student passionate about web development and programming. I
+                love creating projects, exploring new technologies, and sharing knowledge with friends.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="py-5 mt-5 bg-body-secondary" id="portfolio">
+        <div class="container p-5">
+            <div class="text-center mb-5">
+                <h1 class="fw-bold" style="color: blueviolet; font-size: 8vh;">👍 My Portfolio</h1>
+                <p class="text-dark">A selection of my recent projects</p>
+            </div>
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card portfolio-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Portfolio Website</h5>
+                            <p class="card-text">
+                                Personal portfolio built with HTML, CSS and Bootstrap.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-outline-primary btn-sm">Live Demo</a>
+                            <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card portfolio-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Landing Page</h5>
+                            <p class="card-text">
+                                Responsive landing page for business.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-outline-primary btn-sm">Live Demo</a>
+                            <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card portfolio-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Website UI</h5>
+                            <p class="card-text">
+                                Modern and clean UI design project.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-outline-primary btn-sm">Live Demo</a>
+                            <a href="#" class="btn btn-outline-dark btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="py-5 mt-5" id="blog">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h1 class="fw-bold" style="font-size: 8vh;">💙Blog💙</h1>
+                <p>Latest articles and updates</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Blog Post 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Frontend Tips for Beginners</h5>
+                            <p class="card-text">
+                                Simple tips to start your journey in frontend development.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Post 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Bootstrap Grid Explained</h5>
+                            <p class="card-text">
+                                Learn how the Bootstrap grid works for responsive design.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Post 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Creating Modern UI</h5>
+                            <p class="card-text">
+                                Step by step guide to designing modern user interfaces.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="#" class="btn btn-outline-primary btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- contoct -->
+    <section id="contoct" class="section mt-5 bg-body-secondary">
+        <h2 class="text-center mb-4" style="color: blueviolet; font-size: 8vh;"> 👇 Contact Me 👇</h2>
+        <div class="container p-5">
+            <form id="contactForm" action="https://api.sheetmonkey.io/form/93i8znffDuJVvTTBquYKRr">
+                <!-- Name -->
+                <input id="name" class="form-control mb-2" placeholder="Your Name">
+                <div id="nameError" class="error">Please enter your name</div>
+
+                <!-- Email -->
+                <input id="email" type="email" class="form-control mb-2" placeholder="Your Email">
+                <div id="emailError" class="error">Please enter your email</div>
+
+                <!-- Message -->
+                <textarea id="message" class="form-control mb-2" style="height: 20vh;"
+                    placeholder="Your Message"></textarea>
+                <div id="messageError" class="error">Please enter your message</div>
+
+                <button class="btn w-100 mt-3 btn-outline-primary" type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-primary-subtle p-2 mt-5">
+        <div class="container text-center">
+            <p class="text-dark">&copy; 2025 All Rights Reseved</p>
+            <p class="mb-0 text-dark">
+                <strong>
+                    Desing By Engineer Mahmoud ibrahim
+                </strong>
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- contact script -->
+    <script>
+        const form = document.getElementById("contactForm");
+        const inputs = ["name", "email", "message"];
+
+        // Hide error while typing
+        inputs.forEach(id => {
+            document.getElementById(id).addEventListener("input", () => {
+                document.getElementById(id + "Error").style.display = "none";
+            });
+        });
+
+        // Form submit validation
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            let valid = true;
+            inputs.forEach(id => {
+                const input = document.getElementById(id);
+                const error = document.getElementById(id + "Error");
+                if (input.value.trim() === "") {
+                    error.style.display = "block";
+                    valid = false;
+                }
+            });
+            if (valid) {
+                alert("Message sent successfully 👍✔️");
+                form.reset();
+            }
+        });
+    </script>
+
+    <!-- coding JS Dark and Mood -->
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle("light");
+        }
+
+        const fades = document.querySelectorAll(".fade");
+        window.addEventListener("scroll", () => {
+            fades.forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+                    el.classList.add("show");
+                }
+            });
+        });
+    </script>
+
+    <!-- link JS -->
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
